@@ -1,0 +1,68 @@
+## Additional resources relevant to _The Wild Bee Data Standard_
+
+- **Native Bee Monitoring RCN Data Management Workshop**:
+    - Agenda: https://www.nativebeemonitoring.org/news/workshop-data-management 
+    - Videos
+        - Workshop presentations Day 1: https://youtube.com/playlist?list=PLh3NEUAQ4ng7eQF_xnDYgreNjazdNXiQG&si=bhsF6MhMPKIu7fkw 
+        - Workshop presentations Day 2: https://youtube.com/playlist?list=PLh3NEUAQ4ng63v-hUamq1lEpLaUvg2JAF&si=vEvF1NYL6fIUaPCP 
+        - Data management and digitization: examples and resources: https://youtube.com/playlist?list=PLh3NEUAQ4ng5IgHQHZnftYtNZzPzdz0gr&si=3U_VSxfYdbj92gdl
+        - Data management with different types of data: https://youtube.com/playlist?list=PLh3NEUAQ4ng6GXVYe2xJHQVVvWkbglVdZ&si=bRRe8UGHCllIF5NV 
+- **Links referenced in _The Wild Bee Data Standard_ manuscript (Du Clos et al., 2025)**:
+    - Darwin Core term list: https://dwc.tdwg.org/terms/ 
+    - GBIF: https://www.gbif.org/ 
+        - Citation guidelines: https://www.gbif.org/citation-guidelines
+        - Global Registry of Scientific Collections (GrSciColl): https://scientific-collections.gbif.org/
+        - GBIF North America: https://www.gbif-north-america.org/community/
+        - Templates to map occurrence data to Darwin Core terms:
+            - For occurrence data: https://ipt.gbif.org/manual/en/ipt/latest/occurrence-data#templates 
+            - For sampling event data: https://ipt.gbif.org/manual/en/ipt/latest/sampling-event-data#templates 
+    - Symbiota: 
+        - Homepage: https://symbiota.org/
+        - Bee Library: https://library.big-bee.net/portal/ 
+        - SCAN: https://scan-bugs.org/portal/ 
+        - Ecdysis: https://ecdysis.org/index.php 
+        - Symbiota Documentation: https://biokic.github.io/symbiota-docs/ 
+        - Citation guidelines: https://biokic.github.io/symbiota-docs/coll_manager/citation/ 
+    - BeeBDC:
+        - Homepage: https://jbdorey.github.io/BeeBDC/index.html 
+        - GitHub Repository: https://github.com/jbdorey/BeeBDC/tree/main/inst 
+    - Codes of Conduct or Norms for Data Use:
+        - USGS Bird Banding Laboratory Data Release Policy: https://www.usgs.gov/labs/bird-banding-laboratory/science/data-release-policy
+        - CARE Principles for Indigenous Data Governance: https://www.gida-global.org/care 
+        - US Federal Data Strategy Data Ethics Framework: https://resources.data.gov/assets/documents/fds-data-ethics-framework.pdf
+        - Canadensys Norms for Data Use: https://github.com/Canadensys/norms-for-data-use
+        - VertNet Norms for Data Use: https://vertnet.org/resources/norms.html
+    - Creative Commons: https://creativecommons.org/share-your-work/cclicenses/ 
+    - UUID generator tools:
+        - UUID R Package: https://www.rforge.net/uuid/, https://cran.r-project.org/web/packages/uuid/uuid.pdf 
+        - UUID Generator web application: https://www.uuidgenerator.net/
+        - Guidance from iDigBio on generating UUIDs in Excel: https://www.idigbio.org/wiki/images/0/03/GUIDgeneration.pdf
+    - Other relevant data standards: https://www.gbif.org/standards 
+        - Ecological Metadata Language (EML): https://eml.ecoinformatics.org/ 
+        - Developing standards:
+            - Humboldt Extension to Darwin Core to incorporate inventory and monitoring information, including sampling protocol and effort: https://www.tdwg.org/community/osr/humboldt-extension/ - Plant-pollinator terms
+                - REBIPP: https://ppi.rebipp.org.br/
+                    - Term list: https://ppi.rebipp.org.br/terms/
+                - WorldFAIR: https://worldfair-project.eu/agricultural-biodiversity/ 
+- **Other tools or data sharing platforms**:
+    - iDigBio: https://www.idigbio.org/ 
+    - USDA Plants: https://plants.usda.gov/home 
+    - Discover Life: https://www.discoverlife.org/ 
+    - Global Biotic Interactions (GloBI): https://www.globalbioticinteractions.org/ 
+- **Other options for Collections Management Systems**:
+    - Specify: https://www.specifysoftware.org/ 
+    - Arctos: https://arctosdb.org/ 
+- **Learning opportunities**:
+    - iDigBio Digitization Academy: https://digitizationacademy.org/ 
+    - TDWG YouTube channel: https://www.youtube.com/@tdwg/featured 
+    - Environmental Data Initiative: https://edirepository.org/
+    - Entomological Collections Network listserv https://ecnweb.net/resources/listserv/
+- **Further reading on sharing and using occurrence data**:
+    - Ball-Damerow JE, L. Brenskelle, N. Barve, P.S. Soltis, P. Sierwald, R. Bieler, R. LaFrance, A.H. Ariño, & R.P. Guralnick. 2019 Research applications of primary biodiversity databases in the digital age. PLoS ONE 14(9): e0215794. https://doi.org/10.1371/journal.pone.0215794
+    - Costello, M.J. 2009. Motivating Online Publication of Data. BioScience 59(5): 418–427. https://doi.org/10.1525/bio.2009.59.5.9
+    - Costello, M.J., W.K. Michener, M. Gahegan, Z.Q. Zhang, & P.E. Bourne. 2013. Biodiversity data should be published, cited, and peer reviewed. Trends in Ecology & Evolution 28(8): 454–461. https://doi.org/10.1016/j.tree.2013.05.002
+    - Costello, M.J., & J. Wieczorek. 2014. Best practice for biodiversity data management and publication. Biological Conservation 173: 68–73. https://doi.org/10.1016/j.biocon.2013.10.018 
+    - Costello, M.J., B. Vanhoorne, & W. Appeltans. 2015. Conservation of biodiversity through taxonomy, data publication, and collaborative infrastructures. Conservation Biology 29(4): 1094–1099. https://doi.org/10.1111/cobi.12496 
+    - Guralnick, R.P., A.W. Hill, & M. Lane. 2007. Towards a collaborative, global infrastructure for biodiversity assessment. Ecology Letters 10: 663–672. https://doi.org/10.1111/j.1461-0248.2007.01063.x
+    - Heberling, J.M., J.T. Miller, D. Noesgaard, & D. Schigel. 2021. Data integration enables global biodiversity synthesis. PNAS 118(6): e2018093118 https://doi.org/10.1073/pnas.2018093118
+    - Jetz, W., M.A. McGeoch, R. Guralnick, S. Ferrier, J. Beck, M.J. Costello, M. Fernandez, G.N. Geller, P. Keil, C. Merow, C. Meyer, F.E. Muller-Karger, H.M. Pereira, E.C. Regan, D.S. Schmeller, & E. Turak. 2019. Essential biodiversity variables for mapping and monitoring species populations. Nature Ecology & Evolution 3: 539–551 https://doi.org/10.1038/s41559-019-0826-1
