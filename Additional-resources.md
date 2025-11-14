@@ -45,7 +45,7 @@
              - [Humboldt Extension Quick Reference Guide](https://eco.tdwg.org/terms/)
              - [Humboldt Extension GitHub Respository](https://github.com/tdwg/hc)
              - [GBIF Survey and Monitoring Data Quick-Start Guide](https://docs.gbif.org/survey-monitoring-quick-start/en/)
-             - [GBIF Webinar on introducing the Humboldt extension to Darwin Core](https://vimeo.com/1092389806)
+             - [GBIF Webinar: Introducing the Humboldt extension to Darwin Core](https://vimeo.com/1092389806)
                  - [GBIF Forum thread on this webinar](https://discourse.gbif.org/t/the-humboldt-extension-to-darwin-core/5970)
         - Plant-pollinator terms
              - [REBIPP](https://ppi.rebipp.org.br/) 
@@ -70,5 +70,43 @@
     - [The OBIS Manual](https://manual.obis.org/)
     - [The Carpentries](https://carpentries.org/)
     - [What are Essential Biodiversity Variables?](https://geobon.org/ebvs/what-are-ebvs/)
-
+- **Indigenous Data Sovereignty and Indigenous Data Governance**:
+    - [U.S. Indigenous Data Sovereignty Network](https://usindigenousdatanetwork.org/) 
+    - [The Collaboratory for Indigenous Data Governance](https://indigenousdatalab.org/) 
+    - [Local Contexts](https://localcontexts.org/) 
+    - [GBIF Indigenous Data Governance Task Group](https://www.gbif.org/news/1Ke3Gk2USgdIW5OgDlBIKY/open-data-for-people-and-purpose-gbif-establishes-task-group-on-indigenous-data-governance) 
+- **Additional links about Darwin Core**:
+    - [Darwin Core Maintenance Group](https://www.tdwg.org/community/dwc/) 
+    - [Darwin Core GitHub Repository](https://github.com/tdwg/dwc) 
+    - Darwin Core Archive (DwC-A)
+        - [Building a Darwin Core Archive for publication to GBIF](https://ipt.gbif.org/manual/en/ipt/latest/dwca-guide) 
+        - [Building a Darwin Core Archive for publication to a Symbiota portal](https://docs.symbiota.org/Collection_Manager_Guide/Data_Publishing/creating_dwca) 
+    - Darwin Core Data Package (DwC-DP) -- [UNDER REVIEW THROUGH AT LEAST DEC 2025](https://gbif.github.io/dwc-dp/)
+        - [DwC-DP Guide](https://gbif.github.io/dwc-dp/dp/) 
+        - [DwC-DP Quick Reference Guide](https://gbif.github.io/dwc-dp/qrg/) 
+        - [GBIF Webinar: Introducing the Darwin Core Data Package](https://www.gbif.org/event/7oJVaWQZ2wlknRfM7w4OXE/introducing-the-darwin-core-data-package) 
+        - [GBIF Webinar: Darwin Core Data Package - A new publishing format for biodiversity data](https://vimeo.com/1115790159) 
+            - [GBIF Forum thread on this webinar](https://discourse.gbif.org/t/darwin-core-data-package-a-new-publishing-format-for-biodiversity-data-technical-support-hour-for-gbif-nodes/6050) 
+	- [Registered Extensions of Darwin Core on GBIF](https://rs.gbif.org/extensions.html) 
+- **Additional links about GBIF**: 
+    - [GBIF Documentation](https://docs.gbif.org/documentation-guidelines/en/) 
+    - [GBIF Training Courses](https://training.gbif.org/en/) 
+    - [GBIF Vimeo Channel](https://vimeo.com/gbif) 
+        - [Video playlist: Technical Support Hour for Nodes](https://vimeo.com/showcase/10095350) 
+        - [Video playlist: Data Use Club](https://vimeo.com/showcase/9533896) 
+    - [GBIF Community Forum](https://discourse.gbif.org/) 
+    - [GBIF IPT Manual](https://ipt.gbif.org/manual/en/ipt/latest/) 
+    - [The value of GBIF](https://www.gbif.org/value) 
+    - [GBIF Analytics: Global Data Trends](gbif.org/analytics/global)
+    - [GBIF Governance](https://www.gbif.org/governance) 
+- **Taxonomy and occurrence data on GBIF**:
+    - [GBIF Webinar: Switching GBIF's taxonomic backbone to the Catalogue of Life extended release (x-release)](https://vimeo.com/1029184370) 
+        - [GBIF Forum thread on this video](https://discourse.gbif.org/t/investigating-taxonomic-issues-on-gbif-org/5633) 
+    - [GBIF Webinar: Investigating taxonomic issues on GBIF.org](https://vimeo.com/1055511239) 
+        - [GBIF Forum thread on this video](https://discourse.gbif.org/t/switching-gbif-s-taxonomic-backbone-to-the-catalogue-of-life-extended-release-x-release-gbif-technical-support-hour-for-nodes/5417/6) 
+    - [Catalogue of Life](https://www.catalogueoflife.org/) 
+    - [Checklist Bank](https://www.checklistbank.org/)
+    - Species names databases:
+        - [Integrated Taxonomic Information System (ITIS)](https://www.itis.gov/), the current source for bee nomenclature for the Catalogue of Life (and therefore the source for GBIF) 
+        - [World Register of Marine Species (WoRMS)](https://marinespecies.org/)
 
