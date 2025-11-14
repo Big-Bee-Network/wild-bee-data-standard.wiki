@@ -107,6 +107,6 @@
     - [Catalogue of Life](https://www.catalogueoflife.org/) 
     - [Checklist Bank](https://www.checklistbank.org/)
     - Species names databases:
-        - [Integrated Taxonomic Information System (ITIS)](https://www.itis.gov/), the current source for bee nomenclature for the Catalogue of Life (and therefore the source for GBIF) 
+        - [Integrated Taxonomic Information System (ITIS)](https://www.itis.gov/), the current source for bee names for the Catalogue of Life (and therefore the source for GBIF) 
         - [World Register of Marine Species (WoRMS)](https://marinespecies.org/)
 
