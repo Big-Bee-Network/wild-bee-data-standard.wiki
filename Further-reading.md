@@ -26,6 +26,8 @@ Hughes, Alice C., Michael C. Orr, Keping Ma, et al. 2021. “Sampling Biases Sha
 
 Hughes, Alice, Nazli Demirel, David Barnes, et al. 2025. “Understanding the Adequacy and Representativeness of Species Distribution Data.” Preprint, Ecology and Evolutionary Biology, October 5. [https://doi.org/10.32942/X28S82](https://doi.org/10.32942/X28S82).
 
+Jennings, Lydia, Talia Anderson, Andrew Martinez, et al. 2023. “Applying the ‘CARE Principles for Indigenous Data Governance’ to Ecology and Biodiversity Research.” Nature Ecology & Evolution 7 (10): 1547–51. https://doi.org/10.1038/s41559-023-02161-2.
+
 Jennings, Lydia, Katherine Jones, Riley Taitingfong, et al. 2025. “Governance of Indigenous Data in Open Earth Systems Science.” _Nature Communications_ 16 (1): 572. [https://doi.org/10.1038/s41467-024-53480-2](https://doi.org/10.1038/s41467-024-53480-2).
 
 Jetz, Walter, Melodie A. McGeoch, Robert Guralnick, et al. 2019. “Essential Biodiversity Variables for Mapping and Monitoring Species Populations.” _Nature Ecology & Evolution_ 3 (4): 539–51. [https://doi.org/10.1038/s41559-019-0826-1](https://doi.org/10.1038/s41559-019-0826-1).
