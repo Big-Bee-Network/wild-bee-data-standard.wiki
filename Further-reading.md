@@ -4,13 +4,13 @@ Berendsohn, Walter G., Anastasios Anagnostopoulos, Gregor Hagedorn, et al. 1999.
 
 Burgess, Neil, Hilary Kemp, Ayesha Hargey, et al. 2025. “The Past, Present and Future of Online Biodiversity Knowledge Systems.” Preprint, Biodiversity, September 24. [https://doi.org/10.32942/X2464F](https://doi.org/10.32942/X2464F).
 
-Costello, Mark J. 2009. “Motivating Online Publication of Data.” _BioScience_ 59 (5): 418–27. [https://doi.org/10.1525/bio.2009.59.5.9](https://doi.org/10.1525/bio.2009.59.5.9).
-
-Costello, Mark J., William K. Michener, Mark Gahegan, Zhi-Qiang Zhang, and Philip E. Bourne. 2013. “Biodiversity Data Should Be Published, Cited, and Peer Reviewed.” _Trends in Ecology & Evolution_ 28 (8): 454–61. [https://doi.org/10.1016/j.tree.2013.05.002](https://doi.org/10.1016/j.tree.2013.05.002).
-
 Costello, Mark J., Bart Vanhoorne, and Ward Appeltans. 2015. “Conservation of Biodiversity through Taxonomy, Data Publication, and Collaborative Infrastructures.” _Conservation Biology_ 29 (4): 1094–99. [https://doi.org/10.1111/cobi.12496](https://doi.org/10.1111/cobi.12496).
 
 Costello, Mark J., and John Wieczorek. 2014. “Best Practice for Biodiversity Data Management and Publication.” _Biological Conservation_ 173 (May): 68–73. [https://doi.org/10.1016/j.biocon.2013.10.018](https://doi.org/10.1016/j.biocon.2013.10.018).
+
+Costello, Mark J., William K. Michener, Mark Gahegan, Zhi-Qiang Zhang, and Philip E. Bourne. 2013. “Biodiversity Data Should Be Published, Cited, and Peer Reviewed.” _Trends in Ecology & Evolution_ 28 (8): 454–61. [https://doi.org/10.1016/j.tree.2013.05.002](https://doi.org/10.1016/j.tree.2013.05.002).
+
+Costello, Mark J. 2009. “Motivating Online Publication of Data.” _BioScience_ 59 (5): 418–27. [https://doi.org/10.1525/bio.2009.59.5.9](https://doi.org/10.1525/bio.2009.59.5.9).
 
 Gonzalez, Andrew, Tom August, Sallie Bailey, et al. 2025. “From Data to Decisions: Towards a Biodiversity Monitoring Standards  Framework.” Preprint. [https://doi.org/10.32942/X2SW7C](https://doi.org/10.32942/X2SW7C).
 
@@ -20,15 +20,15 @@ Heberling, J. Mason, Joseph T. Miller, Daniel Noesgaard, Scott B. Weingart, and 
 
 Hortal, Joaquín, Francesco De Bello, José Alexandre F. Diniz-Filho, Thomas M. Lewinsohn, Jorge M. Lobo, and Richard J. Ladle. 2015. “Seven Shortfalls That Beset Large-Scale Knowledge of Biodiversity.” _Annual Review of Ecology, Evolution, and Systematics_ 46 (1): 523–49. [https://doi.org/10.1146/annurev-ecolsys-112414-054400](https://doi.org/10.1146/annurev-ecolsys-112414-054400).
 
+Hughes, Alice, Nazli Demirel, David Barnes, et al. 2025. “Understanding the Adequacy and Representativeness of Species Distribution Data.” Preprint, Ecology and Evolutionary Biology, October 5. [https://doi.org/10.32942/X28S82](https://doi.org/10.32942/X28S82).
+
 Hughes, Alice C., James B. Dorey, Silas Bossert, Huijie Qiao, and Michael C. Orr. 2024. “Big Data, Big Problems? How to Circumvent Problems in Biodiversity Mapping and Ensure Meaningful Results.” _Ecography_ 2024 (8): e07115. [https://doi.org/10.1111/ecog.07115](https://doi.org/10.1111/ecog.07115).
 
 Hughes, Alice C., Michael C. Orr, Keping Ma, et al. 2021. “Sampling Biases Shape Our View of the Natural World.” _Ecography_ 44 (9): 1259–69. [https://doi.org/10.1111/ecog.05926](https://doi.org/10.1111/ecog.05926).
 
-Hughes, Alice, Nazli Demirel, David Barnes, et al. 2025. “Understanding the Adequacy and Representativeness of Species Distribution Data.” Preprint, Ecology and Evolutionary Biology, October 5. [https://doi.org/10.32942/X28S82](https://doi.org/10.32942/X28S82).
+Jennings, Lydia, Katherine Jones, Riley Taitingfong, et al. 2025. “Governance of Indigenous Data in Open Earth Systems Science.” _Nature Communications_ 16 (1): 572. [https://doi.org/10.1038/s41467-024-53480-2](https://doi.org/10.1038/s41467-024-53480-2).
 
 Jennings, Lydia, Talia Anderson, Andrew Martinez, et al. 2023. “Applying the ‘CARE Principles for Indigenous Data Governance’ to Ecology and Biodiversity Research.” Nature Ecology & Evolution 7 (10): 1547–51. https://doi.org/10.1038/s41559-023-02161-2.
-
-Jennings, Lydia, Katherine Jones, Riley Taitingfong, et al. 2025. “Governance of Indigenous Data in Open Earth Systems Science.” _Nature Communications_ 16 (1): 572. [https://doi.org/10.1038/s41467-024-53480-2](https://doi.org/10.1038/s41467-024-53480-2).
 
 Jetz, Walter, Melodie A. McGeoch, Robert Guralnick, et al. 2019. “Essential Biodiversity Variables for Mapping and Monitoring Species Populations.” _Nature Ecology & Evolution_ 3 (4): 539–51. [https://doi.org/10.1038/s41559-019-0826-1](https://doi.org/10.1038/s41559-019-0826-1).
 
