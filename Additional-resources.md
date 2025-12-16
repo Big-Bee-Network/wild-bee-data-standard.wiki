@@ -81,7 +81,7 @@
     - Darwin Core Archive (DwC-A)
         - [Building a Darwin Core Archive for publication to GBIF](https://ipt.gbif.org/manual/en/ipt/latest/dwca-guide) 
         - [Building a Darwin Core Archive for publication to a Symbiota portal](https://docs.symbiota.org/Collection_Manager_Guide/Data_Publishing/creating_dwca) 
-    - Darwin Core Data Package (DwC-DP) -- [UNDER REVIEW THROUGH AT LEAST DEC 2025](https://gbif.github.io/dwc-dp/)
+    - Darwin Core Data Package (DwC-DP) -- [UNDER REVIEW THROUGH AT LEAST JANUARY 2026](https://gbif.github.io/dwc-dp/)
         - [DwC-DP Guide](https://gbif.github.io/dwc-dp/dp/) 
         - [DwC-DP Quick Reference Guide](https://gbif.github.io/dwc-dp/qrg/) 
         - [GBIF Webinar: Introducing the Darwin Core Data Package](https://www.gbif.org/event/7oJVaWQZ2wlknRfM7w4OXE/introducing-the-darwin-core-data-package) 
