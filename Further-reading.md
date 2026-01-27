@@ -12,7 +12,7 @@ Costello, Mark J., William K. Michener, Mark Gahegan, Zhi-Qiang Zhang, and Phili
 
 Costello, Mark J. 2009. “Motivating Online Publication of Data.” _BioScience_ 59 (5): 418–27. [https://doi.org/10.1525/bio.2009.59.5.9](https://doi.org/10.1525/bio.2009.59.5.9).
 
-Damerow, Joan E., Natalie H. Raia, Val Stanley, et al. 2025. “Opening Doors to Physical Sample Tracking and Attribution in Earth and Environmental Sciences.” Scientific Data 12 (1): 1047. [https://doi.org/10.1038/s41597-025-05295-z]([https://doi.org/10.1038/s41597-025-05295-z).
+Damerow, Joan E., Natalie H. Raia, Val Stanley, et al. 2025. “Opening Doors to Physical Sample Tracking and Attribution in Earth and Environmental Sciences.” Scientific Data 12 (1): 1047. [https://doi.org/10.1038/s41597-025-05295-z](https://doi.org/10.1038/s41597-025-05295-z).
 
 Gonzalez, Andrew, Tom August, Sallie Bailey, et al. 2025. “From Data to Decisions: Towards a Biodiversity Monitoring Standards  Framework.” Preprint. [https://doi.org/10.32942/X2SW7C](https://doi.org/10.32942/X2SW7C).
 
