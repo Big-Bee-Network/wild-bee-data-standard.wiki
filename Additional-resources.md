@@ -70,6 +70,9 @@
     - [The OBIS Manual](https://manual.obis.org/)
     - [The Carpentries](https://carpentries.org/)
     - [What are Essential Biodiversity Variables?](https://geobon.org/ebvs/what-are-ebvs/)
+- **Addressing the complexities of citing big data downloads**:
+    - [Research Data Alliance Complex Citation Working Group Recommendations](https://zenodo.org/records/15304084) 
+    - [Research Data Alliance Complex Citation Implementation Interest Group](https://www.rd-alliance.org/groups/complex-citation-implementation-interest-group-cci-ig/activity/) 
 - **Indigenous Data Sovereignty and Indigenous Data Governance**:
     - [U.S. Indigenous Data Sovereignty Network](https://usindigenousdatanetwork.org/) 
     - [The Collaboratory for Indigenous Data Governance](https://indigenousdatalab.org/) 
