@@ -1,5 +1,7 @@
 Ball-Damerow, Joan E., Laura Brenskelle, Narayani Barve, et al. 2019. “Research Applications of Primary Biodiversity Databases in the Digital Age.” _PLOS ONE_ 14 (9): e0215794. [https://doi.org/10.1371/journal.pone.0215794](https://doi.org/10.1371/journal.pone.0215794).
 
+Benson, Abigail, Stace E. Beaulieu, Bradley Wade Bishop, et al. 2025. "Planting seeds for thriving data management." _Eos_ 106: [https://doi.org/10.1029/2025EO250109](https://doi.org/10.1029/2025EO250109).
+
 Berendsohn, Walter G., Anastasios Anagnostopoulos, Gregor Hagedorn, et al. 1999. “A Comprehensive Reference Model for Biological Collections and Surveys.” _TAXON_ 48 (3): 511–62. [https://doi.org/10.2307/1224564](https://doi.org/10.2307/1224564).
 
 Burgess, Neil, Hilary Kemp, Ayesha Hargey, et al. 2025. “The Past, Present and Future of Online Biodiversity Knowledge Systems.” Preprint, Biodiversity, September 24. [https://doi.org/10.32942/X2464F](https://doi.org/10.32942/X2464F).
