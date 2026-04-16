@@ -53,7 +53,8 @@
              - [WorldFAIR](https://worldfair-project.eu/agricultural-biodiversity/)  
 - **Other tools or data sharing platforms**:
     - [iDigBio](https://www.idigbio.org/)  
-    - [USDA Plants](https://plants.usda.gov/home)  
+    - [USDA Plants](https://plants.usda.gov/home)
+    - [USDA ARS Biocollections Portal](https://biocollections.ars.usda.gov/)
     - [Discover Life](https://www.discoverlife.org/)  
     - [Global Biotic Interactions (GloBI)](https://www.globalbioticinteractions.org/)
     - [DataONE](https://www.dataone.org/) 
