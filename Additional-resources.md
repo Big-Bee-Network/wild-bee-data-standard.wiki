@@ -52,7 +52,7 @@
                  - [REBIPP Term list](https://ppi.rebipp.org.br/terms/)
              - [WorldFAIR](https://worldfair-project.eu/agricultural-biodiversity/)  
 - **Other tools or data sharing platforms**:
-    - [iDigBio](https://www.idigbio.org/)  
+    - [iDigBio](https://idigbio.gbif.us/)  
     - [USDA Plants](https://plants.usda.gov/home)
     - [USDA ARS Biocollections Portal](https://biocollections.ars.usda.gov/)
     - [Discover Life](https://www.discoverlife.org/)  
@@ -64,7 +64,7 @@
 - **Learning opportunities**:
     - [Earth Science Information Partners (ESIP) Biological Data Standards Cluster](https://www.esipfed.org/collaboration-areas/biological-data-standards/)
     - [iDigBio Digitization Academy](https://digitizationacademy.org/) 
-    - [iDigBio Sustaining Collections Digitization Beyond NSF Funding: A Webinar Series](https://www.idigbio.org/wiki/index.php/Sustaining_Collections_Digitization_Beyond_NSF_Funding:_A_Webinar_Series)
+    - [iDigBio Sustaining Collections Digitization Beyond NSF Funding: A Webinar Series](https://www.youtube.com/playlist?list=PLE9wWtOTu3RKyHGjniHDJuZOekvXWfjQV)
     - [TDWG YouTube channel](https://www.youtube.com/@tdwg/featured)  
     - [Environmental Data Initiative](https://edirepository.org/) 
     - [Entomological Collections Network listserv](https://ecnweb.net/resources/listserv/) 
