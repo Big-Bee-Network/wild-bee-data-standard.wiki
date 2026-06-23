@@ -85,7 +85,7 @@
     - Darwin Core Archive (DwC-A)
         - [Building a Darwin Core Archive for publication to GBIF](https://ipt.gbif.org/manual/en/ipt/latest/dwca-guide) 
         - [Building a Darwin Core Archive for publication to a Symbiota portal](https://docs.symbiota.org/Collection_Manager_Guide/Data_Publishing/creating_dwca) 
-    - Darwin Core Data Package (DwC-DP) -- [CURRENTLY BEING PREPARED FOR RATIFICATION](https://github.com/tdwg/dwc/milestone/20)
+    - Darwin Core Data Package (DwC-DP)
         - [DwC-DP Guide](https://gbif.github.io/dwc-dp/dp/) 
         - [DwC-DP Quick Reference Guide](https://gbif.github.io/dwc-dp/qrg/) 
         - [GBIF Webinar: Introducing the Darwin Core Data Package](https://www.gbif.org/event/7oJVaWQZ2wlknRfM7w4OXE/introducing-the-darwin-core-data-package) 
@@ -104,6 +104,7 @@
     - [GBIF Analytics: Global Data Trends](gbif.org/analytics/global)
     - [GBIF Governance](https://www.gbif.org/governance) 
 - **Taxonomy and occurrence data on GBIF**:
+    - [Catalogue of Life is now the official taxonomic backbone of GBIF](https://www.gbif.org/news/4LbSrCst35Afw9XLa6YWAP/new-and-improved-gbiforg-website) 
     - [GBIF Webinar: Switching GBIF's taxonomic backbone to the Catalogue of Life extended release (x-release)](https://vimeo.com/1029184370) 
         - [GBIF Forum thread on this video](https://discourse.gbif.org/t/investigating-taxonomic-issues-on-gbif-org/5633) 
     - [GBIF Webinar: Investigating taxonomic issues on GBIF.org](https://vimeo.com/1055511239) 
