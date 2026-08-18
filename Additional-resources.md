@@ -63,6 +63,9 @@
     - [Arctos](https://arctosdb.org/)  
 - **Learning opportunities**:
     - [Earth Science Information Partners (ESIP) Biological Data Standards Cluster](https://www.esipfed.org/collaboration-areas/biological-data-standards/)
+         - [Biological Observation Data Standardization - A Primer for Data Managers](https://doi.org/10.6084/m9.figshare.16806712)
+         - [How to Build a Living Document – the Bio Data Standards Primer Guidelines](https://www.esipfed.org/how-to-build-a-living-document-the-bio-data-standards-primer-guidelines/)
+         - [ESIP Biological Data Cluster (BDS) Primer Guide](https://esipfed.github.io/bds-primer-guidelines/)
     - [iDigBio Digitization Academy](https://digitizationacademy.org/) 
     - [iDigBio Sustaining Collections Digitization Beyond NSF Funding: A Webinar Series](https://www.youtube.com/playlist?list=PLE9wWtOTu3RKyHGjniHDJuZOekvXWfjQV)
     - [TDWG YouTube channel](https://www.youtube.com/@tdwg/featured)  
