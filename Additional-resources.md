@@ -78,6 +78,7 @@
     - [Research Data Alliance Complex Citation Working Group Recommendations](https://zenodo.org/records/15304084) 
     - [Research Data Alliance Complex Citation Implementation Interest Group](https://www.rd-alliance.org/groups/complex-citation-implementation-interest-group-cci-ig/activity/) 
 - **Indigenous Data Sovereignty and Indigenous Data Governance**:
+    - [Guidelines for the Governance of Indigenous Data in Scholarly Publishing](https://indigenousdatalab.org/2024/11/27/publishing-guidelines-for-the-governance-of-indigenous-data/) 
     - [U.S. Indigenous Data Sovereignty Network](https://usindigenousdatanetwork.org/) 
     - [The Collaboratory for Indigenous Data Governance](https://indigenousdatalab.org/) 
     - [Local Contexts](https://localcontexts.org/) 
