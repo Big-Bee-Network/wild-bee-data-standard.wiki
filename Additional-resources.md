@@ -66,6 +66,8 @@
          - [Biological Observation Data Standardization - A Primer for Data Managers](https://doi.org/10.6084/m9.figshare.16806712)
          - [How to Build a Living Document – the Bio Data Standards Primer Guidelines](https://www.esipfed.org/how-to-build-a-living-document-the-bio-data-standards-primer-guidelines/)
          - [ESIP Biological Data Cluster (BDS) Primer Guide](https://esipfed.github.io/bds-primer-guidelines/)
+    - [Symbiota Support Group](https://symbiota.org/symbiota-support-group/)
+         - [All Symbiota Support Group Recorded Meetings](https://www.youtube.com/playlist?list=PLkh-Tgi56p5NX0opVbpRVMsx8Jc-PTV3m) - [How to upload data to Symbiota portals (2026 Update)](https://www.youtube.com/watch?v=3YaBxZdXjeE)
     - [iDigBio Digitization Academy](https://digitizationacademy.org/) 
     - [iDigBio Sustaining Collections Digitization Beyond NSF Funding: A Webinar Series](https://www.youtube.com/playlist?list=PLE9wWtOTu3RKyHGjniHDJuZOekvXWfjQV)
     - [TDWG YouTube channel](https://www.youtube.com/@tdwg/featured)  
