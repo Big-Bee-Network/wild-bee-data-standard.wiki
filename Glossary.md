@@ -20,13 +20,17 @@
 
 **Data ethics**: Describes proper use and protection of openly accessible data to develop and maintain trust between data generators, managers, and users.
 
-**Data life cycle**: Eight steps that describe how to work with data throughout and beyond its use in a particular project: Plan, Collect, Assure, Describe, Preserve, Discover, Integrate, and Analyze. https://escholarship.org/uc/item/7tf5q7n3  (Strasser et al., 2012). 
+**Data life cycle**: Eight steps that describe how to work with data throughout and beyond its use in a particular project: Plan, Collect, Assure, Describe, Preserve, Discover, Integrate, and Analyze. https://escholarship.org/uc/item/7tf5q7n3  (Strasser et al., 2012). Alternatively, a seven step plan has the following steps: Plan, Collect, Process, Analyze, Preserve, Share, and Reuse. https://rdmkit.elixir-europe.org/data_life_cycle (Alper et al., 2025).
 
 **Data model**: Formal, codified relationships between types of information. When based on an ontology, it is called a semantic model.
+
+**Data resilience**: The long term availability and reusability of data (ORCA and Arancio 2026).
 
 **Data sovereignty**: The idea that data are subject to the laws of the place they were collected.
 
 **Data standard**: Guidelines to describe and record data. (https://www.usgs.gov/data-management/data-standards) 
+
+**Data stewardship**: The actions involved in supporting, promoting, and guiding the use and reuse of data throughout the data life cycle (Blake et al. 2026).
 
 **Digital specimen**: A digitized record of a physical specimen.
 
@@ -77,6 +81,10 @@
 
 ### References
 
+Alper, P., F. D'Anna, B. Droesbeke, M. Andrabi, R.A. Buono, F. Bianchini, K. Bösl, I. Chandramouliswaran, M. Cook, D. Faria, N. Fatima, R. Hooft, N. Jareborg, M. Jetten, D. Pilvar, G. Poiares-Oliviera, M. Popleteeva, L. Portell-Silva, J. Slifka, M. Suchánek, C. van Gelder, D. Welter, U. Wittig, F. Coppens, & C. Goble. 2025. RDMkit: A research data management toolkit for life sciences. Patterns 6(9): 101345. https://doi.org/10.1016/j.patter.2025.101345.
+
+Blake, R. E., M. Celnick, & K. Wing. 2026. Ocean Data Stewardship Toolkit. Zenodo. https://doi.org/10.5281/zenodo.21397627
+
 Carroll, S.R., I. Garba, O.L. Figueroa-Rodríguez, J. Holbrook, R. Lovette, S. Materechera, M. Parsons, K. Raseroka, D. Rodriguez-Lonebear, R. Rowe, R. Sara, J.D. Walker, J. Anderson, & M. Hudson. 2020. The CARE Principles for Indigenous Data Governance. Data Science Journal 19(43): 1–12. https://doi.org/10.5334/dsj-2020-043.
 
 Haak, L.L., M. Fenner., L. Paglione, E. Pentz, & H. Ratner. 2012. ORCID: a system to uniquely identify researchers. Learned Publishing 25(4): 259-264. https://doi.org/10.1087/20120404
@@ -84,6 +92,8 @@ Haak, L.L., M. Fenner., L. Paglione, E. Pentz, & H. Ratner. 2012. ORCID: a syste
 Jones, M.B., M. O’Brien, B. Mecum, C. Boettiger, M. Schildhauer, M. Maier, T. Whiteaker, S. Earl, & S. Chong. 2019. Ecological Metadata Language version 2.2.0. KNB Data Repository. https://doi.org/10.5063/F11834T2.
 
 Lendemer. J., B. Thiers, A.K. Monfils, J. Zaspel, E.R. Ellwood, A. Bentley, K. LeVan, J. Bates, D. Jennings, D. Contreras, L. Lagomarsino, P. Mabee, L.S. Ford, R. Guralnick, R.E. Gropp, M. Revelez, N. Cobb, K. Seltmann, & M.C. Aime. 2020. The Extended Specimen Network: A Strategy to Enhance US Biodiversity Collections, Promote Research and Education. BioScience 70(1): 23–30. https://doi.org/10.1093/biosci/bizl140.
+
+Open Research Community Accelerator & J.C. Arancio. 2026. Data Resilience Interview Synthesis and Candidate Pilots: Phase 1 Findings from Key-Informant Interviews (Versions 1.0 (Phase 1 Final Report)). Zenodo. https://doi.org/10.5281/zenodo.22258670.
 
 Robertson, T., M. Döring, R. Guralnick, D. Bloom, J. Wieczorek, K. Braak, J. Otegui, L. Russell, & P. Desmet. 2014. The GBIF Integrated Publishing Toolkit: Facilitating the Efficient Publishing of Biodiversity Data on the Internet. PLoS ONE 9(8): e102623.  https://doi.org/10.1371/journal.pone.0102623.
 
