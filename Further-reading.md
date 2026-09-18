@@ -16,7 +16,7 @@ Costello, Mark J. 2009. “Motivating Online Publication of Data.” _BioScience
 
 Damerow, Joan E., Natalie H. Raia, Val Stanley, et al. 2025. “Opening Doors to Physical Sample Tracking and Attribution in Earth and Environmental Sciences.” Scientific Data 12 (1): 1047. [https://doi.org/10.1038/s41597-025-05295-z](https://doi.org/10.1038/s41597-025-05295-z).
 
-Gonzalez, Andrew, Tom August, Sallie Bailey, et al. 2025. “From Data to Decisions: Towards a Biodiversity Monitoring Standards  Framework.” Preprint. [https://doi.org/10.32942/X2SW7C](https://doi.org/10.32942/X2SW7C).
+Gonzalez, Andrew, Tom August, Sallie Bailey, et al. 2026. “From Data to Decisions: Toward a Biodiversity Monitoring Standards Framework.” Proceedings of the National Academy of Sciences 123 (10): e2519347123. https://doi.org/10.1073/pnas.2519347123.
 
 Guralnick, Robert P., Andrew W. Hill, and Meredith Lane. 2007. “Towards a Collaborative, Global Infrastructure for Biodiversity Assessment.” _Ecology Letters_ 10 (8): 663–72. [https://doi.org/10.1111/j.1461-0248.2007.01063.x](https://doi.org/10.1111/j.1461-0248.2007.01063.x).
 
