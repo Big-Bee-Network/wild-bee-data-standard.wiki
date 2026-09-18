@@ -50,6 +50,8 @@ Proença, Vânia, Laura Jane Martin, Henrique Miguel Pereira, et al. 2017. “Gl
 
 Qiao, Huijie, Michael C. Orr, and Alice C. Hughes. 2024. “Measuring Metrics: What Diversity Indicators Are Most Appropriate for Different Forms of Data Bias?” _Ecography_ 2024 (9): e07042. [https://doi.org/10.1111/ecog.07042](https://doi.org/10.1111/ecog.07042).
 
+Sedran-Price, Cassandra, Rachel A. Ankeny, Riley Taitingfong, et al. 2026. “Why Environmental and Ecological Researchers Who Use Models Should CARE.” One Earth, September, 101813. https://doi.org/10.1016/j.oneear.2026.101813.
+
 Soriano-Redondo, Andrea, Ricardo A. Correia, Vijay Barve, et al. 2024. “Harnessing Online Digital Data in Biodiversity Monitoring.” _PLOS Biology_ 22 (2): e3002497. [https://doi.org/10.1371/journal.pbio.3002497](https://doi.org/10.1371/journal.pbio.3002497).
 
 Sterner, Beckett, Steve Elliott, Edward E Gilbert, and Nico M Franz. 2023. “Unified and Pluralistic Ideals for Data Sharing and Reuse in Biodiversity.” Database 2023 (July): baad048. [https://doi.org/10.1093/database/baad048](https://doi.org/10.1093/database/baad048).
