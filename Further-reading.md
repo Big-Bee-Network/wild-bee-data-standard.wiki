@@ -38,6 +38,8 @@ Jetz, Walter, Melodie A. McGeoch, Robert Guralnick, et al. 2019. “Essential Bi
 
 Marshall, Leon, Nicolas Leclercq, Luísa G. Carvalheiro, et al. 2024. “Understanding and Addressing Shortfalls in European Wild Bee Data.” _Biological Conservation_ 290 (February): 110455. [https://doi.org/10.1016/j.biocon.2024.110455](https://doi.org/10.1016/j.biocon.2024.110455).
 
+Miller, Joseph, Caitlin Mandeville, Dmitry Schigel, et al. 2026. “The Global Biodiversity Information Facility at 25.” Biodiversity Data Journal 14: e208528. [https://doi.org/10.3897/BDJ.14.e208528](https://doi.org/10.3897/BDJ.14.e208528).
+
 Moudrý, Vítězslav, Manuele Bazzichetto, Ruben Remelgado, et al. 2024. “Optimising Occurrence Data in Species Distribution Models: Sample Size, Positional Uncertainty, and Sampling Bias Matter.” _Ecography_ 2024 (12): e07294. [https://doi.org/10.1111/ecog.07294](https://doi.org/10.1111/ecog.07294).
 
 Orr, Michael C., Georg Albert, Alice C. Hughes, et al. 2025. “Dark Data Limit the Biological Sciences.” _Science Bulletin_ 70 (4): 452–53. [https://doi.org/10.1016/j.scib.2024.10.021](https://doi.org/10.1016/j.scib.2024.10.021).
